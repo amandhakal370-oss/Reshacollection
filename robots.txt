@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://delightful-cat-f55e2f.netlify.app/sitemap.xml
